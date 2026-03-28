@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Cricket Wireless and Simple Mobile refills and activations at Express Stop in Baxley, GA. Also AT&T and Verizon. Call 912-705-0263."/>
+  <title>Mobile Plans & Refills | Express Stop – Baxley, GA</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .plans-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      margin-top: 0;
+    }
+    .plans-secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+    .refill-steps {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 24px;
+    }
+    .refill-step {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--r-lg);
+      padding: 32px 26px;
+      text-align: center;
+      transition: var(--ease);
+    }
+    .refill-step:hover { background: rgba(255,255,255,.09); border-color: rgba(0,230,118,.2); }
+    .refill-step-num {
+      width: 52px; height: 52px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 700; font-size: 1.2rem;
+      color: var(--navy);
+      margin: 0 auto 18px;
+    }
+    .refill-step h4 { color: var(--white); margin-bottom: 8px; }
+    .refill-step p { color: rgba(255,255,255,.5); font-size: .88rem; line-height: 1.65; }
+    @media(max-width:820px){
+      .plans-grid{grid-template-columns:1fr}
+      .plans-secondary{grid-template-columns:1fr}
+      .refill-steps{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+      <div class="nav-links">
+        <a href="home.html">Home</a><a href="services.html">Services</a><a href="repairs.html">Repairs</a>
+        <a href="phones.html">Phones</a><a href="plans.html" class="active">Plans</a>
+        <a href="about.html">About</a><a href="contact.html">Contact</a>
+        <a href="repairs.html" class="nav-cta">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html">Home</a><a href="services.html">Services</a><a href="repairs.html">Repairs</a>
+    <a href="phones.html">Phones</a><a href="plans.html" class="active">Plans</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="repairs.html" class="mobile-cta">Get a Free Quote</a>
+  </div>
+</nav>
+<a href="tel:9127050263" class="fab"><span class="fab-icon">📞</span> 912-705-0263</a>
+
+<main class="page-top">
+  <div class="page-hero">
+    <div class="grid-overlay"></div>
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="home.html">Home</a><span class="sep">›</span><span>Mobile Plans</span></div>
+      <div class="overline">Refills &amp; Activations</div>
+      <h1>Mobile Plans &amp; Refills</h1>
+      <p>Your local home for <strong style="color:var(--accent)">Cricket Wireless</strong> and <strong style="color:var(--accent)">Simple Mobile</strong> — plus AT&T and Verizon. Walk in, no appointment needed.</p>
+      <div class="pill-strip">
+        <span class="pill"><span class="check">✓</span>Walk-in Activation</span>
+        <span class="pill"><span class="check">✓</span>Number Porting</span>
+        <span class="pill"><span class="check">✓</span>Plan Setup Help</span>
+        <span class="pill"><span class="check">✓</span>Honest Advice</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIMARY CARRIERS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="overline">Primary Carriers</div>
+        <h2>Cricket &amp; Simple Mobile — Our Specialty</h2>
+        <p>We're your Baxley home for both Cricket Wireless and Simple Mobile. Come in and we'll get you set up quickly.</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card primary reveal">
+          <div class="plan-hd cricket">
+            <div class="plan-primary-badge">⭐ Primary Carrier</div>
+            <h3>Cricket Wireless</h3>
+            <p>Unlimited plans on AT&T's network — affordable, reliable, no contracts.</p>
+          </div>
+          <div class="plan-bd">
+            <div class="plan-feature"><div class="plan-check">✓</div>Refills for all Cricket plan types</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>New line activations in store</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Phone number porting</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Account setup &amp; help</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Unlimited data plan options</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Family plan setup available</div>
+            <div style="margin-top:20px">
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center">Visit Store for Cricket →</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-card primary reveal">
+          <div class="plan-hd simple">
+            <div class="plan-primary-badge">⭐ Primary Carrier</div>
+            <h3>Simple Mobile</h3>
+            <p>Flexible no-contract prepaid plans — great value on T-Mobile's network.</p>
+          </div>
+          <div class="plan-bd">
+            <div class="plan-feature"><div class="plan-check">✓</div>Refills for all Simple Mobile plans</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>New activations in store</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>SIM card setup</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>International calling options</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Hotspot-enabled plan options</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Help choosing the right plan</div>
+            <div style="margin-top:20px">
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;background:#d91e36;box-shadow:0 6px 24px rgba(217,30,54,.35)">Visit Store for Simple Mobile →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO REFILL -->
+  <section class="section--sm" style="background:var(--navy)">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="overline" style="justify-content:center">How to Get Started</div>
+        <h2 style="color:var(--white)">Getting a Refill or Activation Is Easy</h2>
+      </div>
+      <div class="refill-steps">
+        <div class="refill-step reveal">
+          <div class="refill-step-num">1</div>
+          <h4>Walk In</h4>
+          <p>Come to 31 Douglas Drive in Baxley, Mon–Sat 8AM–10PM. No appointment needed.</p>
+        </div>
+        <div class="refill-step reveal">
+          <div class="refill-step-num">2</div>
+          <h4>Tell Us Your Plan</h4>
+          <p>We'll help you pick the right plan or process your refill quickly and accurately.</p>
+        </div>
+        <div class="refill-step reveal">
+          <div class="refill-step-num">3</div>
+          <h4>You're Connected</h4>
+          <p>Walk out fully set up and connected. We'll answer any questions along the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECONDARY CARRIERS -->
+  <section class="section" style="background:var(--off)">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="overline">Also Available</div>
+        <h2>Verizon &amp; AT&T Refills</h2>
+        <p>We also handle refills for Verizon and AT&T prepaid customers.</p>
+      </div>
+      <div class="plans-secondary">
+        <div class="plan-card reveal">
+          <div class="plan-hd verizon">
+            <h3>Verizon</h3>
+            <p>Prepaid refill service for existing Verizon customers.</p>
+          </div>
+          <div class="plan-bd">
+            <div class="plan-feature"><div class="plan-check">✓</div>Verizon prepaid refills</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Account assistance</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Quick in-store processing</div>
+            <div style="margin-top:20px"><a href="contact.html" class="btn btn-secondary" style="width:100%;justify-content:center">Ask In Store</a></div>
+          </div>
+        </div>
+        <div class="plan-card reveal">
+          <div class="plan-hd att">
+            <h3>AT&amp;T</h3>
+            <p>Prepaid refill service for existing AT&amp;T customers.</p>
+          </div>
+          <div class="plan-bd">
+            <div class="plan-feature"><div class="plan-check">✓</div>AT&amp;T prepaid refills</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Account assistance</div>
+            <div class="plan-feature"><div class="plan-check">✓</div>Quick in-store processing</div>
+            <div style="margin-top:20px"><a href="contact.html" class="btn btn-secondary" style="width:100%;justify-content:center">Ask In Store</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOT SURE -->
+  <section class="section cta-section section--sm">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="overline" style="justify-content:center">Need Help?</div>
+        <h2>Not Sure Which Plan Is Right?</h2>
+        <p>Walk in and our friendly team will help you compare options — no pressure, just honest advice to find the best plan for your budget.</p>
+        <div class="btn-group" style="justify-content:center">
+          <a href="contact.html" class="btn btn-primary btn-xl">📍 Visit Store for Activation</a>
+          <a href="tel:9127050263" class="btn btn-outline btn-xl">📞 Call 912-705-0263</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+        <p>Your local home for Cricket Wireless and Simple Mobile in Baxley, GA.</p>
+        <div class="footer-phone"><div class="footer-phone-icon">📞</div><div><div class="footer-phone-num"><a href="tel:9127050263" style="color:var(--accent);text-decoration:none">912-705-0263</a></div><div class="footer-phone-label">Primary Line</div></div></div>
+      </div>
+      <div class="footer-col"><h5>Pages</h5><ul><li><a href="home.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="repairs.html">Repairs</a></li><li><a href="phones.html">Phones</a></li><li><a href="plans.html">Plans</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Carriers</h5><ul><li><a href="plans.html">Cricket Wireless</a></li><li><a href="plans.html">Simple Mobile</a></li><li><a href="plans.html">Verizon</a></li><li><a href="plans.html">AT&amp;T</a></li></ul></div>
+      <div class="footer-col"><h5>Hours &amp; Location</h5><div class="hours-list" style="margin-bottom:16px"><div class="hours-row"><span class="hours-day">Mon–Sat</span><span class="hours-time">8AM–10PM</span></div><div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div></div><p style="color:rgba(255,255,255,.5);font-size:.88rem">📍 31 Douglas Drive<br>Baxley, GA 31513</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Express Stop. Baxley, Georgia.</span><span>Additional inquiries: <a href="tel:9125009623">912-500-9623</a></span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

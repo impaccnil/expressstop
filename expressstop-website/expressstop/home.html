@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Express Stop – Trusted phone & computer repair in Baxley, GA. 10+ years experience. Walk-ins welcome. Call 912-705-0263."/>
+  <meta name="keywords" content="phone repair Baxley GA, computer repair Baxley, Cricket Wireless Baxley, screen repair Georgia"/>
+  <title>Express Stop | Phone & Computer Repair – Baxley, GA</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Express Stop | Baxley's Trusted Tech Repair Shop"/>
+  <meta property="og:description" content="Phone & computer repair, Cricket Wireless, Simple Mobile, and accessories. 10+ years serving Baxley, GA."/>
+  <meta property="og:type" content="website"/>
+  <style>
+    /* ── Hero ──────────────────────────────────────────────── */
+    .hero {
+      min-height: calc(100vh - 70px);
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      /* REPLACE: use a real store/repair photo */
+      background: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1600&q=75') center/cover no-repeat;
+      opacity: .07;
+    }
+    .hero-mesh {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 100% at 75% 40%, rgba(0,230,118,.1) 0%, transparent 55%),
+        radial-gradient(ellipse 50% 70% at 5% 80%, rgba(26,58,120,.45) 0%, transparent 55%),
+        linear-gradient(175deg, var(--navy) 0%, var(--navy-2) 55%, #07122b 100%);
+    }
+    .hero-grid {
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(0,230,118,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,230,118,.025) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 64px;
+      align-items: center;
+      padding: 80px 0;
+    }
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .live-dot {
+      width: 9px; height: 9px;
+      background: var(--accent);
+      border-radius: 50%;
+      box-shadow: 0 0 0 0 rgba(0,230,118,.5);
+      animation: livePulse 2s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes livePulse {
+      0%  { box-shadow: 0 0 0 0 rgba(0,230,118,.55); }
+      70% { box-shadow: 0 0 0 9px rgba(0,230,118,0); }
+      100%{ box-shadow: 0 0 0 0 rgba(0,230,118,0); }
+    }
+    .eyebrow-text {
+      font-family: var(--font-display);
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.55);
+    }
+    .eyebrow-sep { color: rgba(255,255,255,.18); font-size: .7rem; }
+    .eyebrow-loc {
+      font-family: var(--font-display);
+      font-size: .8rem;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: .06em;
+    }
+    .hero h1 { color: var(--white); margin-bottom: 22px; }
+    .hero h1 .line-accent { color: var(--accent); display: block; }
+    .hero-sub {
+      color: rgba(255,255,255,.62);
+      font-size: 1.08rem;
+      max-width: 520px;
+      line-height: 1.8;
+      margin-bottom: 36px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 44px; }
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    /* Hero visual */
+    .hero-visual-wrap { position: relative; }
+    .hero-card {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--r-xl);
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+    .hero-img-slot {
+      width: 100%;
+      aspect-ratio: 4/3;
+      background: linear-gradient(135deg, #0d1f45 0%, #1a3a78 100%);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem;
+      
+    }
+    .hero-stats-row {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1px;
+      background: rgba(255,255,255,.07);
+    }
+    .hero-stat {
+      padding: 20px 14px;
+      text-align: center;
+      background: rgba(6,13,31,.7);
+    }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .hero-stat-lbl { font-size: .72rem; color: rgba(255,255,255,.45); margin-top: 3px; }
+    .hero-float-badge {
+      position: absolute;
+      top: -18px; left: -22px;
+      background: var(--accent);
+      color: var(--navy);
+      padding: 14px 18px;
+      border-radius: var(--r-md);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: .85rem;
+      line-height: 1.3;
+      box-shadow: 0 10px 32px rgba(0,230,118,.45);
+      animation: floatBadge 3.5s ease-in-out infinite;
+    }
+    @keyframes floatBadge {
+      0%,100% { transform: translateY(0); }
+      50%      { transform: translateY(-7px); }
+    }
+
+    /* ── Services grid ─────────────────────────────────────── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 24px;
+    }
+    .svc-card {
+      background: var(--white);
+      border: 1px solid var(--g100);
+      border-radius: var(--r-lg);
+      padding: 36px 28px;
+      transition: var(--ease);
+      position: relative;
+      overflow: hidden;
+    }
+    .svc-card::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: 0;
+      width: 100%; height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dim));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: var(--ease);
+    }
+    .svc-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--sh-lg);
+      border-color: rgba(0,230,118,.15);
+    }
+    .svc-card:hover::after { transform: scaleX(1); }
+    .svc-card h3 { margin: 20px 0 10px; }
+    .svc-card p { color: var(--text-soft); font-size: .9rem; line-height: 1.7; margin-bottom: 20px; }
+    .svc-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: var(--font-display); font-weight: 600; font-size: .82rem;
+      color: var(--blue-m); transition: var(--ease);
+    }
+    .svc-link:hover { gap: 10px; color: var(--accent-dim); }
+
+    /* ── Why us grid ───────────────────────────────────────── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 24px;
+    }
+    .why-item {
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--r-lg);
+      padding: 32px 26px;
+      transition: var(--ease);
+    }
+    .why-item:hover {
+      background: rgba(255,255,255,.07);
+      border-color: rgba(0,230,118,.2);
+      transform: translateY(-4px);
+    }
+    .why-item .why-icon { font-size: 1.8rem; margin-bottom: 16px; display: block; }
+    .why-item h4 { color: var(--white); margin-bottom: 8px; }
+    .why-item p { color: rgba(255,255,255,.5); font-size: .88rem; line-height: 1.65; }
+
+    /* ── Closing wrap-up ───────────────────────────────────── */
+    .wrap-up {
+      background: var(--off);
+      border-radius: var(--r-2xl);
+      padding: 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .wrap-up::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: radial-gradient(circle, rgba(0,230,118,.1) 0%, transparent 65%);
+    }
+    .wrap-up p { color: var(--text-soft); max-width: 560px; margin: 0 auto 36px; font-size: 1.02rem; line-height: 1.8; }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .hero-ctas { justify-content: center; }
+      .hero-trust { justify-content: center; }
+      .hero-visual-wrap { max-width: 460px; margin: 0 auto; }
+      .hero-float-badge { top: -12px; left: -12px; font-size: .78rem; padding: 11px 14px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .wrap-up { padding: 44px 28px; }
+    }
+    @media (max-width: 580px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 400px) {
+      .why-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="home.html" class="nav-logo">
+        <div class="logo-mark">⚡</div>
+        <div class="logo-text">Express<span>Stop</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="home.html" id="nav-home" class="active">Home</a>
+        <a href="services.html" id="nav-services">Services</a>
+        <a href="repairs.html" id="nav-repairs">Repairs</a>
+        <a href="phones.html" id="nav-phones">Phones</a>
+        <a href="plans.html" id="nav-plans">Plans</a>
+        <a href="about.html" id="nav-about">About</a>
+        <a href="contact.html" id="nav-contact">Contact</a>
+        <a href="repairs.html" class="nav-cta">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html" id="mnav-home">Home</a>
+    <a href="services.html" id="mnav-services">Services</a>
+    <a href="repairs.html" id="mnav-repairs">Repairs</a>
+    <a href="phones.html" id="mnav-phones">Phones &amp; Accessories</a>
+    <a href="plans.html" id="mnav-plans">Mobile Plans</a>
+    <a href="about.html" id="mnav-about">About Us</a>
+    <a href="contact.html" id="mnav-contact">Contact</a>
+    <a href="repairs.html" class="mobile-cta">Get a Free Quote</a>
+  </div>
+</nav>
+
+<!-- FLOATING CALL BUTTON -->
+<a href="tel:9127050263" class="fab" aria-label="Call now">
+  <span class="fab-icon">📞</span> 912-705-0263
+</a>
+
+<main class="page-top">
+
+  <!-- ═══════════════════════ HERO ═══════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-mesh"></div>
+    <div class="hero-grid"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content animate-fadeup">
+          <div class="hero-eyebrow">
+            <div class="live-dot"></div>
+            <span class="eyebrow-text">Open Now · Mon–Sat 8AM–10PM</span>
+            <span class="eyebrow-sep">|</span>
+            <span class="eyebrow-loc">📍 Baxley, Georgia</span>
+          </div>
+          <h1>
+            Trusted Phone &amp; Computer Repair
+            <span class="line-accent">in Baxley – 10+ Years</span>
+          </h1>
+          <p class="hero-sub">
+            Fast turnaround, quality parts, and honest pricing — from the local tech shop Baxley has trusted for over a decade. Walk in anytime, no appointment needed.
+          </p>
+          <div class="hero-ctas">
+            <a href="repairs.html" class="btn btn-primary btn-xl">🔧 Get a Free Quote</a>
+            <a href="tel:9127050263" class="btn btn-outline btn-xl">📞 Call 912-705-0263</a>
+            <a href="contact.html" class="btn btn-ghost">📍 Get Directions</a>
+          </div>
+          <div class="hero-trust">
+            <span class="pill"><span class="check">✓</span>Walk-ins Welcome</span>
+            <span class="pill"><span class="check">✓</span>No Appointment Needed</span>
+            <span class="pill"><span class="check">✓</span>Free Diagnosis</span>
+            <span class="pill"><span class="check">✓</span>Quality Parts</span>
+          </div>
+        </div>
+        <div class="hero-visual-wrap animate-fadeup-d2">
+          <div class="hero-float-badge">⭐ 10+ Years<br>in Baxley, GA</div>
+          <div class="hero-card">
+            <div class="hero-img-slot">
+              
+              <img src="images/IMG_0576.jpeg" alt="Express Stop – Baxley GA" style="width:100%;height:100%;object-fit:cover"> 
+            </div>
+            <div class="hero-stats-row">
+              <div class="hero-stat">
+                <div class="hero-stat-num">10+</div>
+                <div class="hero-stat-lbl">Years Serving<br>Baxley</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-num">★ 5</div>
+                <div class="hero-stat-lbl">Star Google<br>Reviews</div>
+              </div>
+              <div class="hero-stat">
+                <div class="hero-stat-num">Fast</div>
+                <div class="hero-stat-lbl">Repair<br>Turnaround</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ MARQUEE STRIP ══════════════════ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item">⚡ Phone Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">💻 Computer Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📱 Cricket Wireless</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📶 Simple Mobile</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🔋 Battery Replacement</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🛡️ Screen Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🎮 Console Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📦 Accessories</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <!-- duplicate for seamless loop -->
+      <span class="marquee-item">⚡ Phone Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">💻 Computer Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📱 Cricket Wireless</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📶 Simple Mobile</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🔋 Battery Replacement</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🛡️ Screen Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">🎮 Console Repair</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+      <span class="marquee-item">📦 Accessories</span><span class="marquee-item"><span class="marquee-dot"></span></span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ WHO WE ARE ══════════════════════ -->
+  <section class="section" style="background:var(--off)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center">
+        <div class="reveal">
+          <div class="overline">Who We Are</div>
+          <h2 style="margin-bottom:20px">Baxley's Neighborhood Tech Shop</h2>
+          <p style="color:var(--text-soft);line-height:1.85;margin-bottom:18px">
+            Express Stop has been serving the people of Baxley, Georgia for over <strong>10 years</strong>. We're a family-owned convenience and tech repair shop that genuinely cares about every customer who walks through our door.
+          </p>
+          <p style="color:var(--text-soft);line-height:1.85;margin-bottom:32px">
+            Whether it's a cracked screen, a dead laptop, a phone refill, or a new Cricket plan — we handle it fast, affordably, and with care. No appointment needed. Walk-ins always welcome.
+          </p>
+          <div class="btn-group">
+            <a href="about.html" class="btn btn-secondary">Our Story →</a>
+            <a href="repairs.html" class="btn btn-outline-dark">Get a Free Quote</a>
+          </div>
+        </div>
+        <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div class="stat-card">
+            <div class="stat-num">10<span>+</span></div>
+            <div class="stat-label">Years Serving Baxley</div>
+          </div>
+          <div class="stat-card" style="background:var(--navy);border-color:transparent">
+            <div class="stat-num" style="color:var(--accent)">⭐ 5</div>
+            <div class="stat-label" style="color:rgba(255,255,255,.5)">Star Reviews</div>
+          </div>
+          <div class="stat-card" style="background:linear-gradient(135deg,var(--accent),var(--accent-dim));border-color:transparent">
+            <div class="stat-num" style="color:var(--navy)">Fast</div>
+            <div class="stat-label" style="color:rgba(6,13,31,.6)">Repair Turnaround</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" style="color:var(--blue-m)">Free</div>
+            <div class="stat-label">Quotes & Diagnosis</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SERVICES ═══════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="overline">What We Do</div>
+        <h2>Everything Your Device Needs</h2>
+        <p>From screen repairs to mobile refills — we've got Baxley covered.</p>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card reveal">
+          <div class="icon-box">📱</div>
+          <h3>Phone Repair</h3>
+          <p>Cracked screen, dead battery, broken port — we fix iPhones and Android phones with quality parts and expert care.</p>
+          <a href="services.html" class="svc-link">View Pricing →</a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="icon-box">💻</div>
+          <h3>Computer Repair</h3>
+          <p>Slow PC, broken laptop, virus issues — we diagnose and repair desktops and laptops quickly and affordably.</p>
+          <a href="services.html" class="svc-link">View Pricing →</a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="icon-box">📦</div>
+          <h3>Phones &amp; Accessories</h3>
+          <p>Browse our selection of smartphones, cases, chargers, and screen protectors at fair prices.</p>
+          <a href="phones.html" class="svc-link">Shop Now →</a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="icon-box" style="background:linear-gradient(135deg,#007a3d,#00a651)">📱</div>
+          <h3>Cricket Wireless</h3>
+          <p>Your local Cricket Wireless home. Refills, new activations, number ports, and plan setup — all in store.</p>
+          <a href="plans.html" class="svc-link">See Plans →</a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="icon-box" style="background:linear-gradient(135deg,#9c0f24,#d91e36)">📶</div>
+          <h3>Simple Mobile</h3>
+          <p>No-contract Simple Mobile plans and refills. Fast in-store activation with friendly help choosing the right plan.</p>
+          <a href="plans.html" class="svc-link">See Plans →</a>
+        </div>
+        <div class="svc-card reveal">
+          <div class="icon-box icon-box--accent">💬</div>
+          <h3>Free Quote</h3>
+          <p>Not sure what's wrong? Bring it in — we'll diagnose for free and give you an honest quote before any work begins.</p>
+          <a href="repairs.html" class="svc-link">Request Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WHY CHOOSE US ══════════════════ -->
+  <section class="section" style="background:var(--navy)">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="overline" style="justify-content:center">Why Express Stop</div>
+        <h2 style="color:var(--white)">Why Baxley Trusts Us</h2>
+        <p style="color:rgba(255,255,255,.55)">10+ years of honest, reliable service. Here's why customers keep coming back.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item reveal"><span class="why-icon">🏆</span><h4>10+ Years Experience</h4><p>A decade of solving device problems means we've seen everything — and know how to fix it.</p></div>
+        <div class="why-item reveal"><span class="why-icon">⚡</span><h4>Fast &amp; Reliable</h4><p>Most repairs completed quickly. We'll contact you the moment your device is ready.</p></div>
+        <div class="why-item reveal"><span class="why-icon">💰</span><h4>Affordable Pricing</h4><p>Fair, transparent prices with no hidden fees. You approve the cost before we start.</p></div>
+        <div class="why-item reveal"><span class="why-icon">🏡</span><h4>Local &amp; Family-Owned</h4><p>Proudly rooted in Baxley, Georgia. Your neighbors, not a chain store.</p></div>
+        <div class="why-item reveal"><span class="why-icon">🔩</span><h4>Quality Parts</h4><p>We source reliable parts so your device works great long after we fix it.</p></div>
+        <div class="why-item reveal"><span class="why-icon">🤝</span><h4>Honest, Friendly Service</h4><p>No jargon, no upsells. Just straightforward advice and genuine care.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+  <section class="section" style="background:var(--navy-2)">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="overline" style="justify-content:center">Customer Reviews</div>
+        <h2 style="color:var(--white)">What Our Customers Say</h2>
+        <p style="color:rgba(255,255,255,.5)">Real feedback from real Baxley customers.</p>
+      </div>
+      <div class="testimonials-carousel reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Shattered my iPhone screen and they had it looking brand new same day. Price was fair and the staff was super friendly. Won't go anywhere else in Baxley!"</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-av">JT</div>
+              <div><div class="reviewer-name">Jamie T.</div><div class="reviewer-loc">Baxley, GA · Google Review</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Set up my Cricket plan in about 10 minutes. The staff explained everything clearly and didn't push me toward plans I didn't need. Best phone shop in town!"</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-av">MR</div>
+              <div><div class="reviewer-name">Maria R.</div><div class="reviewer-loc">Baxley, GA · Google Review</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"My laptop completely died and I thought I'd lost everything. Brought it here and they diagnosed it fast. Fixed it, saved my files, and the price was very reasonable."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-av">DW</div>
+              <div><div class="reviewer-name">David W.</div><div class="reviewer-loc">Baxley, GA · Google Review</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"Great local business. They fixed my son's Samsung galaxy screen quickly and it looked perfect. So much cheaper than going to the big chain stores. Highly recommend!"</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-av">KL</div>
+              <div><div class="reviewer-name">Karen L.</div><div class="reviewer-loc">Baxley, GA · Google Review</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>"I've been coming here for years for my Simple Mobile refills. Always quick, always friendly. These guys genuinely care about their customers. Wouldn't go anywhere else."</blockquote>
+            <div class="reviewer">
+              <div class="reviewer-av">RP</div>
+              <div><div class="reviewer-name">Robert P.</div><div class="reviewer-loc">Baxley, GA · Google Review</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" onclick="carouselPrev()" aria-label="Previous">‹</button>
+        <div class="carousel-dots">
+          <button class="carousel-dot active" onclick="carouselGo(0)"></button>
+          <button class="carousel-dot" onclick="carouselGo(1)"></button>
+          <button class="carousel-dot" onclick="carouselGo(2)"></button>
+        </div>
+        <button class="carousel-btn" onclick="carouselNext()" aria-label="Next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WRAP-UP CTA ════════════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="wrap-up reveal">
+        <div class="overline" style="justify-content:center;color:var(--blue-m)"><span style="background:var(--blue-m)"></span>Come See Us</div>
+        <h2 style="margin-bottom:16px">Baxley's Go-To Repair Shop</h2>
+        <p>
+          With over 10 years of experience, affordable pricing, and a team that genuinely cares — Express Stop is the trusted choice for phone repair, computer repair, and mobile services in Baxley, Georgia. No appointment needed, ever.
+        </p>
+        <div class="btn-group" style="justify-content:center">
+          <a href="tel:9127050263" class="btn btn-primary btn-xl">📞 Call Now: 912-705-0263</a>
+          <a href="contact.html" class="btn btn-secondary btn-xl">📍 Get Directions</a>
+          <a href="repairs.html" class="btn btn-outline-dark btn-xl">💬 Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ═══════════════════════ FOOTER ══════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo" style="margin-bottom:0">
+          <div class="logo-mark">⚡</div>
+          <div class="logo-text">Express<span>Stop</span></div>
+        </a>
+        <p>Baxley's trusted phone repair, computer repair, and mobile services shop. Family-owned and serving the community for 10+ years.</p>
+        <div class="footer-phone">
+          <div class="footer-phone-icon">📞</div>
+          <div>
+            <div class="footer-phone-num"><a href="tel:9127050263" style="color:var(--accent);text-decoration:none">912-705-0263</a></div>
+            <div class="footer-phone-label">Primary Line</div>
+          </div>
+        </div>
+        <div class="social-row">
+          <!-- REPLACE: update href links to real social profiles -->
+          <a href="#" class="social-btn" title="Facebook">📘</a>
+          <a href="#" class="social-btn" title="Instagram">📷</a>
+          <a href="#" class="social-btn" title="Google Business">🔍</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="home.html">Home</a></li>
+          <li><a href="services.html">Services &amp; Pricing</a></li>
+          <li><a href="repairs.html">Repair Request</a></li>
+          <li><a href="phones.html">Phones &amp; Accessories</a></li>
+          <li><a href="plans.html">Mobile Plans</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html">Phone Repair</a></li>
+          <li><a href="services.html">Computer Repair</a></li>
+          <li><a href="services.html">Screen Replacement</a></li>
+          <li><a href="services.html">Battery Replacement</a></li>
+          <li><a href="plans.html">Cricket Wireless</a></li>
+          <li><a href="plans.html">Simple Mobile</a></li>
+          <li><a href="repairs.html">Free Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Hours &amp; Location</h5>
+        <div class="hours-list" style="margin-bottom:20px">
+          <div class="hours-row"><span class="hours-day">Mon – Sat</span><span class="hours-time">8:00 AM – 10:00 PM</span></div>
+          <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+        </div>
+        <p style="color:rgba(255,255,255,.5);font-size:.88rem;line-height:1.65">
+          📍 31 Douglas Drive<br>Baxley, GA 31513
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Express Stop. All rights reserved. Baxley, Georgia.</span>
+      <span>For additional inquiries: <a href="tel:9125009623">912-500-9623</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

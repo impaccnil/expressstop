@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Express Stop repair services and pricing in Baxley, GA. iPhone screen repair, Samsung repair, computer repair, battery replacement. Call 912-705-0263."/>
+  <title>Services & Pricing | Express Stop – Baxley, GA</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .process-steps {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 0;
+      position: relative;
+    }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 28px; left: calc(12.5%);
+      right: calc(12.5%);
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-dim));
+      opacity: .3;
+    }
+    .step {
+      text-align: center;
+      padding: 0 16px;
+      position: relative;
+    }
+    .step-num {
+      width: 56px; height: 56px;
+      background: var(--navy);
+      border: 2px solid rgba(0,230,118,.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin: 0 auto 20px;
+      position: relative;
+      z-index: 1;
+    }
+    .step-num.active { background: var(--accent); color: var(--navy); border-color: var(--accent); }
+    .step h4 { color: var(--white); margin-bottom: 8px; }
+    .step p { font-size: .85rem; color: rgba(255,255,255,.5); line-height: 1.6; }
+    .notice-box {
+      background: rgba(0,230,118,.06);
+      border: 1px solid rgba(0,230,118,.2);
+      border-radius: var(--r-md);
+      padding: 20px 24px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin: 28px 0;
+      font-size: .92rem;
+      color: var(--text-soft);
+    }
+    .notice-icon { font-size: 1.4rem; flex-shrink: 0; }
+    @media(max-width:720px){
+      .process-steps{grid-template-columns:1fr 1fr}
+      .process-steps::before{display:none}
+    }
+    @media(max-width:420px){.process-steps{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+      <div class="nav-links">
+        <a href="home.html" id="nav-home">Home</a>
+        <a href="services.html" id="nav-services" class="active">Services</a>
+        <a href="repairs.html" id="nav-repairs">Repairs</a>
+        <a href="phones.html" id="nav-phones">Phones</a>
+        <a href="plans.html" id="nav-plans">Plans</a>
+        <a href="about.html" id="nav-about">About</a>
+        <a href="contact.html" id="nav-contact">Contact</a>
+        <a href="repairs.html" class="nav-cta">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html">Home</a><a href="services.html" class="active">Services</a><a href="repairs.html">Repairs</a>
+    <a href="phones.html">Phones</a><a href="plans.html">Plans</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="repairs.html" class="mobile-cta">Get a Free Quote</a>
+  </div>
+</nav>
+<a href="tel:9127050263" class="fab"><span class="fab-icon">📞</span> 912-705-0263</a>
+
+<main class="page-top">
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="grid-overlay"></div>
+    <div class="container page-hero-inner">
+      <div class="breadcrumb">
+        <a href="home.html">Home</a><span class="sep">›</span><span>Services</span>
+      </div>
+      <div class="overline">Repair Services</div>
+      <h1>Services &amp; Pricing</h1>
+      <p>Transparent pricing, quality parts, honest service. Free diagnosis — you approve the cost before we start.</p>
+      <div class="pill-strip">
+        <span class="pill"><span class="check">✓</span>Free Diagnosis</span>
+        <span class="pill"><span class="check">✓</span>Quality Parts</span>
+        <span class="pill"><span class="check">✓</span>Walk-ins Welcome</span>
+        <span class="pill"><span class="check">✓</span>We'll Notify You When Ready</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="section--sm" style="background:var(--navy)">
+    <div class="container">
+      <h2 style="color:var(--white);text-align:center;margin-bottom:48px">How It Works</h2>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-num active">1</div>
+          <h4>Walk In</h4>
+          <p>No appointment needed. Bring your device to 31 Douglas Drive, Baxley.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Free Diagnosis</h4>
+          <p>We assess your device at no charge and give you an honest quote.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>Payment &amp; Repair</h4>
+          <p>Once you approve the price, we collect payment and get to work.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>We'll Call You</h4>
+          <p>We contact you at 912-705-0263 the moment your device is ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TABLES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="overline">Pricing</div>
+        <h2>Repair Pricing Guide</h2>
+        <p>Call for exact pricing — models and part costs vary. All quotes are free.</p>
+      </div>
+
+      <div class="pricing-tabs">
+        <button class="tab-btn active" onclick="switchTab('iphone-panel',this)">📱 iPhone</button>
+        <button class="tab-btn" onclick="switchTab('samsung-panel',this)">📲 Samsung Galaxy</button>
+        <button class="tab-btn" onclick="switchTab('computer-panel',this)">💻 Computer</button>
+        <button class="tab-btn" onclick="switchTab('other-panel',this)">🔧 Other Devices</button>
+      </div>
+
+      <!-- iPhone -->
+      <div class="pricing-panel active" id="iphone-panel">
+        <div class="pricing-table">
+          <table>
+            <thead><tr><th>iPhone Model</th><th>Screen Repair</th><th>Battery Replacement</th><th>Charging Port</th></tr></thead>
+            <tbody>
+              <tr><td>iPhone 15 Pro Max / 15 Pro</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 15 / 15 Plus</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 14 Pro Max / 14 Pro</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 14 / 14 Plus</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 13 Series</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 12 Series</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 11 / XR</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone X / XS / XS Max</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>iPhone 8 / 7 / 6S</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Samsung -->
+      <div class="pricing-panel" id="samsung-panel">
+        <div class="pricing-table">
+          <table>
+            <thead><tr><th>Samsung Model</th><th>Screen Repair</th><th>Battery</th><th>Charging Port</th></tr></thead>
+            <tbody>
+              <tr><td>Galaxy S24 Ultra</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Galaxy S24 / S24+</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Galaxy S23 Series</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Galaxy S22 Series</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Galaxy A54 / A53 / A52</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Galaxy A34 / A14</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td><td class="price-val">Call for Quote</td></tr>
+              <tr><td>Other Samsung Models</td><td class="price-val" colspan="3">Call or visit — we'll assess it for free</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Computer -->
+      <div class="pricing-panel" id="computer-panel">
+        <div class="pricing-table">
+          <table>
+            <thead><tr><th>Service</th><th>Estimate</th><th>Details</th></tr></thead>
+            <tbody>
+              <tr><td>Diagnosis / Evaluation</td><td class="price-val">FREE</td><td>Always free — no obligation</td></tr>
+              <tr><td>Virus &amp; Malware Removal</td><td class="price-val">Call for Quote</td><td>Full clean + protection setup</td></tr>
+              <tr><td>Laptop Screen Replacement</td><td class="price-val">Call for Quote</td><td>Varies by make/model</td></tr>
+              <tr><td>Battery Replacement (Laptop)</td><td class="price-val">Call for Quote</td><td>Quality replacement batteries</td></tr>
+              <tr><td>RAM / Storage Upgrade</td><td class="price-val">Call for Quote</td><td>Parts + labor included</td></tr>
+              <tr><td>Charging Port Repair</td><td class="price-val">Call for Quote</td><td>Laptops &amp; desktops</td></tr>
+              <tr><td>General Tune-up / Speed Fix</td><td class="price-val">Call for Quote</td><td>Clean, optimize, speed up</td></tr>
+              <tr><td>Data Backup &amp; Recovery</td><td class="price-val">Call for Quote</td><td>Ask about your situation</td></tr>
+              <tr><td>Operating System Reinstall</td><td class="price-val">Call for Quote</td><td>Windows &amp; Mac</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Other -->
+      <div class="pricing-panel" id="other-panel">
+        <div class="pricing-table">
+          <table>
+            <thead><tr><th>Device / Service</th><th>Estimate</th><th>Notes</th></tr></thead>
+            <tbody>
+              <tr><td>iPad / Tablet Screen Repair</td><td class="price-val">Call for Quote</td><td>Varies by model</td></tr>
+              <tr><td>Game Console Repair (PS/Xbox/Switch)</td><td class="price-val">Call for Quote</td><td>Occasional — ask us first</td></tr>
+              <tr><td>Other Android Phones</td><td class="price-val">Call for Quote</td><td>Bring it in for free assessment</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <span class="notice-icon">📋</span>
+        <div>
+          <strong>How pricing works:</strong> All prices listed as "Call for Quote" reflect the wide variation in parts costs across device models and generations. Walk in or call <strong>912-705-0263</strong> for a fast, free quote. We never start work without your approval, and there are <em>no hidden fees</em>.
+        </div>
+      </div>
+
+      <div class="btn-group" style="margin-top:32px">
+        <a href="repairs.html" class="btn btn-primary btn-lg">🔧 Request a Repair</a>
+        <a href="tel:9127050263" class="btn btn-secondary btn-lg">📞 Call for Exact Pricing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US (compact) -->
+  <section class="section section--sm" style="background:var(--off)">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <h2>Why Bring Your Device to Express Stop?</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px">
+        <div class="card reveal" style="text-align:center;padding:28px 20px">
+          <div style="font-size:1.8rem;margin-bottom:12px">🆓</div>
+          <h4>Free Diagnosis</h4>
+          <p style="font-size:.87rem;color:var(--text-soft);margin-top:6px">No cost to find out what's wrong.</p>
+        </div>
+        <div class="card reveal" style="text-align:center;padding:28px 20px">
+          <div style="font-size:1.8rem;margin-bottom:12px">⚡</div>
+          <h4>Fast Turnaround</h4>
+          <p style="font-size:.87rem;color:var(--text-soft);margin-top:6px">Most repairs completed quickly.</p>
+        </div>
+        <div class="card reveal" style="text-align:center;padding:28px 20px">
+          <div style="font-size:1.8rem;margin-bottom:12px">🔩</div>
+          <h4>Quality Parts</h4>
+          <p style="font-size:.87rem;color:var(--text-soft);margin-top:6px">Reliable components that last.</p>
+        </div>
+        <div class="card reveal" style="text-align:center;padding:28px 20px">
+          <div style="font-size:1.8rem;margin-bottom:12px">🤝</div>
+          <h4>No Surprises</h4>
+          <p style="font-size:.87rem;color:var(--text-soft);margin-top:6px">You approve pricing before we start.</p>
+        </div>
+        <div class="card reveal" style="text-align:center;padding:28px 20px">
+          <div style="font-size:1.8rem;margin-bottom:12px">🚶</div>
+          <h4>Walk-ins Welcome</h4>
+          <p style="font-size:.87rem;color:var(--text-soft);margin-top:6px">No appointment ever needed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="section cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <div class="overline" style="justify-content:center">Get Started</div>
+        <h2>Ready to Get Your Device Fixed?</h2>
+        <p>Walk in anytime or call us to describe your issue. Most repairs done quickly — we'll let you know when it's ready.</p>
+        <div class="btn-group" style="justify-content:center">
+          <a href="repairs.html" class="btn btn-primary btn-xl">🔧 Request a Repair</a>
+          <a href="tel:9127050263" class="btn btn-outline btn-xl">📞 912-705-0263</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+        <p>Trusted phone &amp; computer repair in Baxley, GA. Family-owned, 10+ years of experience.</p>
+        <div class="footer-phone"><div class="footer-phone-icon">📞</div><div><div class="footer-phone-num"><a href="tel:9127050263" style="color:var(--accent);text-decoration:none">912-705-0263</a></div><div class="footer-phone-label">Primary Line</div></div></div>
+        <div class="social-row"><a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📷</a><a href="#" class="social-btn">🔍</a></div>
+      </div>
+      <div class="footer-col"><h5>Pages</h5><ul><li><a href="home.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="repairs.html">Repairs</a></li><li><a href="phones.html">Phones</a></li><li><a href="plans.html">Plans</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Phone Repair</a></li><li><a href="services.html">Computer Repair</a></li><li><a href="services.html">Screen Replacement</a></li><li><a href="plans.html">Cricket Wireless</a></li><li><a href="plans.html">Simple Mobile</a></li><li><a href="repairs.html">Free Quote</a></li></ul></div>
+      <div class="footer-col"><h5>Hours &amp; Location</h5><div class="hours-list" style="margin-bottom:16px"><div class="hours-row"><span class="hours-day">Mon–Sat</span><span class="hours-time">8:00 AM–10:00 PM</span></div><div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div></div><p style="color:rgba(255,255,255,.5);font-size:.88rem">📍 31 Douglas Drive<br>Baxley, GA 31513</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Express Stop. All rights reserved.</span><span>For additional inquiries: <a href="tel:9125009623">912-500-9623</a></span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

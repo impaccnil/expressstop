@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="About Express Stop – a family-owned tech repair shop in Baxley, GA serving the community for 10+ years. Call 912-705-0263."/>
+  <title>About Us | Express Stop – Baxley, GA</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .about-layout { display:grid; grid-template-columns:1fr 1.2fr; gap:80px; align-items:center; }
+    .about-img-wrap { position:relative; }
+    .about-img {
+      width:100%; aspect-ratio:4/5;
+      background: linear-gradient(135deg, var(--navy-2) 0%, var(--blue) 100%);
+      border-radius: var(--r-2xl);
+      display:flex; align-items:center; justify-content:center;
+      font-size:5rem; overflow:hidden;
+      /* REPLACE: <img src="images/team.jpg" alt="Express Stop team" style="width:100%;height:100%;object-fit:cover"> */
+    }
+    .about-badge {
+      position:absolute; bottom:-20px; right:-20px;
+      background:var(--accent); color:var(--navy);
+      border-radius:var(--r-lg); padding:22px 26px;
+      text-align:center;
+      font-family:var(--font-display); font-weight:700;
+      box-shadow: 0 12px 36px rgba(0,230,118,.4);
+    }
+    .about-badge .bn { font-size:2.2rem; line-height:1; }
+    .about-badge .bl { font-size:.75rem; opacity:.7; margin-top:4px; }
+    .values-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:32px; }
+    .value-item { display:flex; align-items:flex-start; gap:12px; }
+    .value-dot { width:10px; height:10px; background:var(--accent); border-radius:50%; margin-top:7px; flex-shrink:0; }
+    .value-text { font-size:.9rem; color:var(--text-soft); line-height:1.65; }
+    .value-text strong { color:var(--text); }
+    .team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:24px; }
+    .team-card { text-align:center; }
+    .team-av {
+      width:100px; height:100px; border-radius:50%;
+      background:linear-gradient(135deg, var(--blue-m), var(--accent-dim));
+      display:flex; align-items:center; justify-content:center;
+      font-family:var(--font-display); font-weight:700; font-size:2rem;
+      color:var(--white); margin:0 auto 16px;
+      border: 3px solid rgba(0,230,118,.2);
+      /* REPLACE: <img src="images/staff-name.jpg" alt="Name" style="width:100%;height:100%;object-fit:cover;border-radius:50%"> */
+    }
+    .team-name { font-family:var(--font-display); font-weight:600; font-size:1.05rem; margin-bottom:4px; }
+    .team-role { font-size:.85rem; color:var(--text-soft); }
+    @media(max-width:860px){ .about-layout{grid-template-columns:1fr} .about-img-wrap{max-width:400px;margin:0 auto} }
+    @media(max-width:520px){ .values-grid{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+      <div class="nav-links">
+        <a href="home.html">Home</a><a href="services.html">Services</a><a href="repairs.html">Repairs</a>
+        <a href="phones.html">Phones</a><a href="plans.html">Plans</a>
+        <a href="about.html" class="active">About</a><a href="contact.html">Contact</a>
+        <a href="repairs.html" class="nav-cta">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html">Home</a><a href="services.html">Services</a><a href="repairs.html">Repairs</a>
+    <a href="phones.html">Phones</a><a href="plans.html">Plans</a><a href="about.html" class="active">About</a><a href="contact.html">Contact</a>
+    <a href="repairs.html" class="mobile-cta">Get a Free Quote</a>
+  </div>
+</nav>
+<a href="tel:9127050263" class="fab"><span class="fab-icon">📞</span> 912-705-0263</a>
+
+<main class="page-top">
+  <div class="page-hero">
+    <div class="grid-overlay"></div>
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="home.html">Home</a><span class="sep">›</span><span>About</span></div>
+      <div class="overline">Our Story</div>
+      <h1>About Express Stop</h1>
+      <p>A family-owned tech shop built on trust, experience, and genuine care for the people of Baxley, Georgia.</p>
+    </div>
+  </div>
+
+  <!-- MAIN STORY -->
+  <section class="section">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-img-wrap reveal">
+          <div class="about-img">🏪</div>
+          <div class="about-badge">
+            <div class="bn">10+</div>
+            <div class="bl">Years Serving<br>Baxley, GA</div>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="overline">Our Story</div>
+          <h2 style="margin-bottom:22px">Built on Community &amp; Trust</h2>
+          <p style="color:var(--text-soft);line-height:1.85;margin-bottom:18px">
+            Express Stop started with a simple belief: the people of Baxley deserved a local, honest, affordable place to get their devices fixed and stay connected. More than 10 years later, that's still exactly what we do.
+          </p>
+          <p style="color:var(--text-soft);line-height:1.85;margin-bottom:18px">
+            We're family-owned and deeply rooted in this community. Every customer who walks through our door is treated with respect, and every device we touch is handled with genuine care. We don't rush, we don't cut corners, and we never charge for work you don't need.
+          </p>
+          <p style="color:var(--text-soft);line-height:1.85;margin-bottom:32px">
+            From a cracked iPhone screen to a laptop that won't boot — we've helped thousands of Baxley residents get back on track. We're proud to be the go-to tech stop for our town.
+          </p>
+          <div class="values-grid">
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>Family-owned</strong> and community-focused</div></div>
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>Honest pricing</strong>, no hidden fees</div></div>
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>10+ years</strong> serving Baxley, GA</div></div>
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>Quality parts</strong> on every repair</div></div>
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>Fast service</strong> — we respect your time</div></div>
+            <div class="value-item"><div class="value-dot"></div><div class="value-text"><strong>Walk-ins</strong> always welcome</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="section--sm" style="background:var(--off)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px">
+        <div class="stat-card reveal"><div class="stat-num">10<span>+</span></div><div class="stat-label">Years in Baxley</div></div>
+        <div class="stat-card reveal"><div class="stat-num" style="color:var(--accent-dim)">⭐ 5</div><div class="stat-label">Google Rating</div></div>
+        <div class="stat-card reveal"><div class="stat-num" style="color:var(--blue-m)">Fast</div><div class="stat-label">Repair Turnaround</div></div>
+        <div class="stat-card reveal"><div class="stat-num">Free</div><div class="stat-label">Quotes, Always</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section" style="background:var(--white )">
+    <div class="container">
+      <div class="section-header section-header--center reveal">
+        <div class="overline" style="justify-content:center">How We Operate</div>
+        <h2 style="color:var(--navy)">Our Values</h2>
+        <p style="color:var(--navy)">These aren't just words — they're how we show up for our customers every single day.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px">
+        <div class="why-item reveal"><span class="why-icon">🤝</span><h4>Honesty First</h4><p>We tell you the truth about your device, even if that means a smaller job for us.</p></div>
+        <div class="why-item reveal"><span class="why-icon">🏡</span><h4>Community Roots</h4><p>Baxley is our home. We're not a chain — we're your neighbors.</p></div>
+        <div class="why-item reveal"><span class="why-icon">📚</span><h4>Real Experience</h4><p>10+ years of repairs means we've seen almost every problem — and know how to solve it.</p></div>
+        <div class="why-item reveal"><span class="why-icon">❤️</span><h4>Genuine Care</h4><p>Your device matters to you. That means it matters to us too.</p></div>
+        <div class="why-item reveal"><span class="why-icon">⚡</span><h4>Fast Turnaround</h4><p>We work efficiently because we know being without your phone isn't fun.</p></div>
+        <div class="why-item reveal"><span class="why-icon">💰</span><h4>Fair Pricing</h4><p>Always affordable, always transparent — no surprises on your bill.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section cta-section section--sm">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <h2>Come Meet the Team</h2>
+        <p>We'd love to see you. Stop by Express Stop in Baxley — walk-ins always welcome, no appointment needed.</p>
+        <div class="btn-group" style="justify-content:center">
+          <a href="contact.html" class="btn btn-primary btn-xl">📍 Get Directions</a>
+          <a href="tel:9127050263" class="btn btn-outline btn-xl">📞 912-705-0263</a>
+          <a href="repairs.html" class="btn btn-ghost btn-xl">💬 Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+        <p>Family-owned and proudly serving Baxley, Georgia for over 10 years.</p>
+        <div class="footer-phone"><div class="footer-phone-icon">📞</div><div><div class="footer-phone-num"><a href="tel:9127050263" style="color:var(--accent);text-decoration:none">912-705-0263</a></div><div class="footer-phone-label">Primary Line</div></div></div>
+        <div class="social-row"><a href="#" class="social-btn">📘</a><a href="#" class="social-btn">📷</a><a href="#" class="social-btn">🔍</a></div>
+      </div>
+      <div class="footer-col"><h5>Pages</h5><ul><li><a href="home.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="repairs.html">Repairs</a></li><li><a href="phones.html">Phones</a></li><li><a href="plans.html">Plans</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="tel:9127050263">📞 912-705-0263</a></li><li><a href="contact.html">📍 31 Douglas Drive, Baxley</a></li></ul></div>
+      <div class="footer-col"><h5>Hours</h5><div class="hours-list"><div class="hours-row"><span class="hours-day">Mon–Sat</span><span class="hours-time">8AM–10PM</span></div><div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Express Stop. Baxley, Georgia.</span><span>Additional inquiries: <a href="tel:9125009623">912-500-9623</a></span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

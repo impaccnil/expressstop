@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <meta name="description" content="Request a phone or computer repair at Express Stop in Baxley, GA. Free quote, no appointment needed. Call 912-705-0263."/>
+  <title>Repair Request | Express Stop – Baxley, GA</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .repair-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .repair-info { position: sticky; top: 90px; }
+    .info-card {
+      background: var(--navy);
+      border-radius: var(--r-xl);
+      padding: 44px 36px;
+      color: var(--white);
+    }
+    .info-card h3 { color: var(--white); font-size: 1.4rem; margin-bottom: 28px; }
+    .info-row {
+      display: flex;
+      gap: 14px;
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255,255,255,.07);
+    }
+    .info-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-icon {
+      width: 42px; height: 42px;
+      background: rgba(0,230,118,.1);
+      border: 1px solid rgba(0,230,118,.2);
+      border-radius: var(--r-sm);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .info-lbl { font-size: .72rem; font-family: var(--font-display); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.35); margin-bottom: 3px; }
+    .info-val { color: var(--white); font-size: .93rem; line-height: 1.5; }
+    .info-val a { color: var(--accent); }
+    .form-card {
+      background: var(--white);
+      border: 1px solid var(--g100);
+      border-radius: var(--r-xl);
+      padding: 52px 44px;
+      box-shadow: var(--sh-md);
+    }
+    .form-card h2 { margin-bottom: 8px; }
+    .form-card .form-sub { color: var(--text-soft); margin-bottom: 36px; font-size: .95rem; }
+    .success-msg {
+      display: none;
+      background: rgba(0,230,118,.08);
+      border: 1px solid rgba(0,230,118,.25);
+      border-radius: var(--r-md);
+      padding: 20px 22px;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 28px;
+      font-size: .93rem;
+      color: var(--text);
+    }
+    .success-msg .s-icon { font-size: 1.6rem; }
+    @media(max-width:860px){
+      .repair-layout{grid-template-columns:1fr}
+      .repair-info{position:static}
+      .form-card{padding:36px 28px}
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+      <div class="nav-links">
+        <a href="home.html" id="nav-home">Home</a><a href="services.html" id="nav-services">Services</a>
+        <a href="repairs.html" id="nav-repairs" class="active">Repairs</a><a href="phones.html" id="nav-phones">Phones</a>
+        <a href="plans.html" id="nav-plans">Plans</a><a href="about.html" id="nav-about">About</a>
+        <a href="contact.html" id="nav-contact">Contact</a><a href="repairs.html" class="nav-cta">Free Quote</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="home.html">Home</a><a href="services.html">Services</a><a href="repairs.html" class="active">Repairs</a>
+    <a href="phones.html">Phones</a><a href="plans.html">Plans</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="repairs.html" class="mobile-cta">Get a Free Quote</a>
+  </div>
+</nav>
+<a href="tel:9127050263" class="fab"><span class="fab-icon">📞</span> 912-705-0263</a>
+
+<main class="page-top">
+  <div class="page-hero">
+    <div class="grid-overlay"></div>
+    <div class="container page-hero-inner">
+      <div class="breadcrumb"><a href="home.html">Home</a><span class="sep">›</span><span>Repairs</span></div>
+      <div class="overline">Free Quote</div>
+      <h1>Request a Repair</h1>
+      <p>Walk in anytime or submit your request below. We'll contact you as soon as your device is ready. No appointment needed.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="repair-layout">
+
+        <!-- LEFT: info -->
+        <div class="repair-info reveal">
+          <div class="info-card">
+            <h3>Store Information</h3>
+            <div class="info-row">
+              <div class="info-icon">📍</div>
+              <div><div class="info-lbl">Address</div><div class="info-val">31 Douglas Drive<br>Baxley, GA 31513</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">📞</div>
+              <div><div class="info-lbl">Phone</div><div class="info-val"><a href="tel:9127050263">912-705-0263</a></div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">🕐</div>
+              <div><div class="info-lbl">Hours</div><div class="info-val">Mon–Sat: 8:00 AM – 10:00 PM<br>Sunday: Closed</div></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon">🚶</div>
+              <div><div class="info-lbl">Walk-ins</div><div class="info-val">Always welcome<br>No appointment needed</div></div>
+            </div>
+          </div>
+
+          <div style="margin-top:24px;background:var(--off);border-radius:var(--r-lg);padding:28px;border:1px solid var(--g100)">
+            <h4 style="margin-bottom:14px">How It Works</h4>
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <div style="width:28px;height:28px;background:var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:.8rem;color:var(--navy);flex-shrink:0">1</div>
+                <p style="font-size:.9rem;color:var(--text-soft);padding-top:4px">Submit this form or walk into our store.</p>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <div style="width:28px;height:28px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:.8rem;color:var(--white);flex-shrink:0">2</div>
+                <p style="font-size:.9rem;color:var(--text-soft);padding-top:4px">We diagnose your device — always free.</p>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <div style="width:28px;height:28px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:.8rem;color:var(--white);flex-shrink:0">3</div>
+                <p style="font-size:.9rem;color:var(--text-soft);padding-top:4px">You approve the quote and pay upfront.</p>
+              </div>
+              <div style="display:flex;gap:12px;align-items:flex-start">
+                <div style="width:28px;height:28px;background:var(--navy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:700;font-size:.8rem;color:var(--white);flex-shrink:0">4</div>
+                <p style="font-size:.9rem;color:var(--text-soft);padding-top:4px">We call you at 912-705-0263 when it's done.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: form -->
+        <div class="form-card">
+          <h2>Device Repair Request</h2>
+          <p class="form-sub">Fill out the form below. We'll reach out to confirm and give you a quote. You can also just walk in — no form required.</p>
+
+          <!-- 1. START FORM HERE (Replace your@email.com) -->
+          <form action="https://formsubmit.co/krajyo@gmail.com" method="POST">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Repair Request from Express Stop">
+            <input type="hidden" name="_next" value="https://expressstops.com">
+            
+            <!-- OPTIONAL: This tells FormSubmit to show your success message instead of their page -->
+            <!-- Replace 'thanks.html' with the name of your success page if you have one -->
+            <!-- <input type="hidden" name="_next" value="https://yourwebsite.com"> -->
+
+            <div class="form-group full">
+              <div class="form-group">
+                <label for="fName">Full Name *</label>
+                <!-- Added name="Name" -->
+                <input type="text" id="fName" name="Name" placeholder="Your full name" required/>
+              </div>
+              <div class="form-group">
+                <label for="fPhone">Phone Number *</label>
+                <!-- Added name="Phone" -->
+                <input type="tel" id="fPhone" name="Phone" placeholder="(912) 555-0000" required/>
+              </div>
+              
+              <label for="deviceType">Device Type *</label>
+              <!-- Added name="Device Type" -->
+              <select id="deviceType" name="Device Type" required onchange="updateModels()">
+                <option value="">-- Select device type --</option>
+                <option value="iphone">iPhone</option>
+                <option value="samsung">Samsung Galaxy</option>
+                <option value="computer">Computer</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="model">Model *</label>
+              <!-- Added name="Model" -->
+              <select id="model" name="Model" required>
+                <option value="">-- Select model --</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="fIssue">Describe the Problem *</label>
+              <!-- Added name="Issue Description" -->
+              <textarea id="fIssue" name="Issue Description" placeholder="E.g. Cracked screen..." required></textarea>
+            </div>
+
+            <p style="font-size:.82rem;color:var(--text-soft);margin:14px 0 24px">
+              * We will contact you at the number provided when your device is repaired and ready for pickup.
+            </p>
+
+            <!-- 2. CHANGE BUTTON TO type="submit" -->
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;font-size:.95rem;padding:17px">
+              Submit Repair Request →
+            </button>
+          </form> <!-- END FORM HERE -->
+
+          <p style="text-align:center;margin-top:16px;font-size:.85rem;color:var(--text-soft)">
+            Or call us directly: <a href="tel:9127050263" style="color:var(--blue-m);font-weight:600">912-705-0263</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="home.html" class="nav-logo"><div class="logo-mark">⚡</div><div class="logo-text">Express<span>Stop</span></div></a>
+        <p>Trusted phone &amp; computer repair in Baxley, GA. Walk-ins welcome, 10+ years experience.</p>
+        <div class="footer-phone"><div class="footer-phone-icon">📞</div><div><div class="footer-phone-num"><a href="tel:9127050263" style="color:var(--accent);text-decoration:none">912-705-0263</a></div><div class="footer-phone-label">Primary Line</div></div></div>
+      </div>
+      <div class="footer-col"><h5>Pages</h5><ul><li><a href="home.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="repairs.html">Repairs</a></li><li><a href="phones.html">Phones</a></li><li><a href="plans.html">Plans</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="tel:9127050263">📞 912-705-0263</a></li><li><a href="contact.html">📍 31 Douglas Drive, Baxley</a></li></ul></div>
+      <div class="footer-col"><h5>Hours</h5><div class="hours-list"><div class="hours-row"><span class="hours-day">Mon–Sat</span><span class="hours-time">8AM–10PM</span></div><div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div></div></div>
+    </div>
+    <div class="footer-bottom"><span>© 2025 Express Stop. Baxley, Georgia.</span><span>Additional inquiries: <a href="tel:9125009623">912-500-9623</a></span></div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+<script>
+function updateModels() {
+  const type = document.getElementById("deviceType").value;
+  const modelSelect = document.getElementById("model");
+
+  modelSelect.innerHTML = '<option value="">-- Select model --</option>';
+
+  let models = [];
+
+  if (type === "iphone") {
+    models = [
+      "iPhone 16", "iPhone 16 Plus", "iPhone 16 Pro", "iPhone 16 Pro Max",
+      "iPhone 15", "iPhone 15 Plus", "iPhone 15 Pro", "iPhone 15 Pro Max",
+      "iPhone 14", "iPhone 14 Plus", "iPhone 14 Pro", "iPhone 14 Pro Max",
+      "iPhone 13", "iPhone 13 Mini", "iPhone 13 Pro", "iPhone 13 Pro Max",
+      "iPhone 12", "iPhone 12 Mini", "iPhone 12 Pro", "iPhone 12 Pro Max",
+      "iPhone 11", "iPhone 11 Pro", "iPhone 11 Pro Max",
+      "iPhone X", "iPhone XS", "iPhone XS Max", "iPhone XR",
+      "iPhone SE (3rd Gen)", "iPhone SE (2nd Gen)", "iPhone SE (1st Gen)",
+      "iPhone 8", "iPhone 8 Plus",
+      "iPhone 7", "iPhone 7 Plus",
+      "iPhone 6s", "iPhone 6s Plus",
+      "Other iPhone Model"
+    ];
+  }
+
+  else if (type === "samsung") {
+    models = [
+      "Galaxy S24", "Galaxy S24+", "Galaxy S24 Ultra",
+      "Galaxy S23", "Galaxy S23+", "Galaxy S23 Ultra",
+      "Galaxy S22", "Galaxy S22+", "Galaxy S22 Ultra",
+      "Galaxy A Series",
+      "Other Samsung"
+    ];
+  }
+
+  else if (type === "computer") {
+    models = [
+      "Windows Laptop",
+      "Windows Desktop",
+      "MacBook",
+      "iMac"
+    ];
+  }
+
+  else if (type === "other") {
+    models = [
+      "iPad / Tablet",
+      "Game Console (PS/Xbox/Switch)",
+      "Other Android Phone",
+      "Other Device"
+    ];
+  }
+
+  models.forEach(model => {
+    const option = document.createElement("option");
+    option.value = model;
+    option.textContent = model;
+    modelSelect.appendChild(option);
+  });
+}
+</script>
+</body>
+</html>
